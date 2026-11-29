@@ -1,0 +1,19 @@
+name: BLAZEWARPS
+version: 1.0.0
+main: com.ayush.blazewarps.BlazeWarps
+api-version: '1.21'
+softdepend: [Essentials, LuckPerms]
+permissions:
+  blazewarps.admin:
+    description: Allows creating, deleting, reloading, and setting warp locations
+    default: op
+commands:
+  blazewarps:
+    description: Admin commands for BLAZEWARPS
+    usage: /<command> <help|reload|addwarp|deletewarp>
+    aliases: [bw]
+  warps:
+    description: Open warps GUI or teleport to a warp
+    usage: /<command> [warpname]
+    aliases: [warp]
+    
