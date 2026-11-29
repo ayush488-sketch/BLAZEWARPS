@@ -1,0 +1,71 @@
+gui:
+  title: "&8&lBLAZEWARPS &7- &6Server Warps"
+  rows: 3
+  filler-material: BLACK_STAINED_GLASS_PANE
+
+messages:
+  prefix: "&6&l[BLAZEWARPS] &r"
+  teleported: "&ayou have been successfully teleported to warp &e%warp%&a!"
+  warp-not-found: "&cWarp &e%warp% &cdoes not exist!"
+  location-not-set: "&cLocation for warp &e%warp% &cis not set yet!"
+  location-updated: "&aLocation for warp &e%warp% &aset to your standing block!"
+  warp-added: "&aWarp &e%warp% &acreated (Slot: &b%slot%&a, Icon: &b%icon%&a)!"
+  warp-deleted: "&cWarp &e%warp% &chas been deleted!"
+  reloaded: "&aBLAZEWARPS configuration reloaded!"
+  no-permission: "&cYou doesn't have permission to use this command."
+
+warps:
+  crates:
+    display-name: "&e&lCRATES"
+    icon: YELLOW_SHULKER_BOX
+    slot: 10
+    location-set: false
+    lore:
+      - "&7Open mysterious crates and win rewards!"
+      - "&eLeft-Click to teleport!"
+
+  arena:
+    display-name: "&c&lARENA"
+    icon: DIAMOND_SWORD
+    slot: 11
+    location-set: false
+    lore:
+      - "&7Fight players and prove your PvP skill!"
+      - "&eLeft-Click to teleport!"
+
+  spawn:
+    display-name: "&a&lSPAWN"
+    icon: ENDER_PEARL
+    slot: 13
+    location-set: false
+    lore:
+      - "&7Teleport back to the main server spawn."
+      - "&eLeft-Click to teleport!"
+
+  leaderboards:
+    display-name: "&b&lLEADERBOARDS"
+    icon: NETHER_STAR
+    slot: 15
+    location-set: false
+    lore:
+      - "&7Check the top players on the server!"
+      - "&eLeft-Click to teleport!"
+
+  npcs:
+    display-name: "&6&lNPCS"
+    icon: YELLOW_BUNDLE
+    slot: 16
+    location-set: false
+    lore:
+      - "&7Visit server NPCs, shops, and quests!"
+      - "&eLeft-Click to teleport!"
+
+  afkzone:
+    display-name: "&d&lAFKZONE"
+    icon: AMETHYST_SHARD
+    slot: 22
+    location-set: false
+    lore:
+      - "&7Stay AFK and earn free rewards!"
+      - "&eLeft-Click to teleport!"
+      
